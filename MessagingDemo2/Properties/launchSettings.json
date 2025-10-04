@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "MessagingDemo2": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7025",
+      "launchBrowser": false
+    }
+  }
+}
